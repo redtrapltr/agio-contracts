@@ -1,0 +1,3200 @@
+{
+  "manifestVersion": "3.2",
+  "proxies": [
+    {
+      "address": "0xF14df4950CF57763E54D873c009b39fDadcE554b",
+      "txHash": "0xf0b2951db432d6836e45e78abd341a0827f0523f1dae7977ae507a8d22653fad",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x26c31780DFEe08F3D516C3B2f5311EE6ceB7FFd8",
+      "txHash": "0xc211e5c6aefda03c77147a2d8f3552d09831e02ec8d523b0f5a63032eb10da5b",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x0e5e47c22fd2F56ff87210BC3a313056733B5e1c",
+      "txHash": "0xd571039d1a7907eeacf12b92035366b1546e6fa7e4872d96c9c9aef5ec9622bb",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x2460381B708a3D37814059bF504634339Bbbb16F",
+      "txHash": "0xff3072c5f2027ce0860d5080e7f5bbd8f22be7aad17a85a4e162b9d09792cb8e",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x72B39367f7F81B8125C1C884707f6c332dd3B068",
+      "txHash": "0x584a5aa1a7a90e98ec6586b3dc338bd6e82038fd39deb7fb47d93947eb78b49d",
+      "kind": "uups"
+    },
+    {
+      "address": "0xF9CD12Aae8Cf10D30c75FC124b4c1BdA74ba938E",
+      "txHash": "0xf7ecb526184ec9605be0b59ec35997b1c0498ea747aadfc2c26f32c9644a82a9",
+      "kind": "uups"
+    },
+    {
+      "address": "0x74CdbEC30DD82B8caB7c351a229FA86504895D5e",
+      "txHash": "0x1a32fc83604ad1b5d0517248e2b0bd4b8f3c79ba837fda54b137877bee786a62",
+      "kind": "uups"
+    },
+    {
+      "address": "0x178F2480Bf1f90283c0232D56a1Af83340741f1A",
+      "txHash": "0x1bc8663105d269e12a1f8219c4554125b4eac65b0359c2c9e63d69c3353e6a96",
+      "kind": "uups"
+    },
+    {
+      "address": "0xf81e813A64D4B8C4324b2b0B02D12F34f72aafb2",
+      "txHash": "0x567b169eb1d31f9651d47e8f3b98e45f52bdcd859b5629a2fdfe7307a472d255",
+      "kind": "uups"
+    },
+    {
+      "address": "0x395b293B1791f5cDd870359786AA59Cc2B86366C",
+      "txHash": "0xe1d918d49a50dd115bbf5fa6c04f8c45de85e24cf068dbd73e9deafcccb756c9",
+      "kind": "uups"
+    },
+    {
+      "address": "0x533Ce9f15A533A4bD00BF4555CDFE32B8F203880",
+      "txHash": "0x44411bc4fa8ff9b12ff7884d949e5e5981d08bb7f7b220d6dd5775d4a319e894",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x9e4f401f73a3707667ee013B9a5De2884Cd4f507",
+      "txHash": "0x4f2284dc5546f0eb6164229084f3a04c1a0cfc368911ac1e82dbad8c56a881f0",
+      "kind": "uups"
+    },
+    {
+      "address": "0x2b38897efDa1bbd8B786dB3236cB234FDf89E962",
+      "txHash": "0x483c169e778bfc93d248a923d3e0bd6f97a03a4da0aabfc14097a51ad832f063",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x08BE07c619c3aef7D871162Ee0aC8d45d0509d55",
+      "txHash": "0x358422c89ee4cdad24e5481d00ef634be7c3816e0ad08e18c929c46492cf3efb",
+      "kind": "uups"
+    },
+    {
+      "address": "0xd90271D2E1f96d1a0724d8b52974611CCc260559",
+      "txHash": "0x52dc2543eeb7f9a3f35f653cdaea444b88dd6fe0084ac3ef106c444c973dcc7a",
+      "kind": "uups"
+    },
+    {
+      "address": "0x7E7236420d4Ec1E09A969443d61D852Ae94b5806",
+      "txHash": "0x6233f01e8de1f53bfd0cd247a1f7d52237da2d4705fdb5076a757a7a73ccb926",
+      "kind": "uups"
+    },
+    {
+      "address": "0xc1A2D17A47d1b5839dFB656bc2e42441027890B7",
+      "txHash": "0x64416085114e1d16c88332849d2c196d17d8be27d0fc735479966133abc5573d",
+      "kind": "uups"
+    },
+    {
+      "address": "0xDc6702aabeFbAE343E811DBEC904e8eCd6979fa1",
+      "txHash": "0x362ba5558e5bef0850fea85e6fd8a3012e017a6c24c3abc1743870f3e349e17b",
+      "kind": "uups"
+    },
+    {
+      "address": "0x40f1880cd2930Fa7b69Abea3E08bF11a78f052B8",
+      "txHash": "0xb6a62ccdb766e933a83f2da6a8e2bba701d1ae844be88cb504946762bde4f12f",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xE2e18D420700D4F1462A916FF1F5E0e95DB7ADd3",
+      "txHash": "0xeb9194bcc9a2a8b107d1526d7f94ae91c7d438f7314a7229f16726df81c8234b",
+      "kind": "transparent"
+    }
+  ],
+  "impls": {
+    "96c708e6d19cbe6ec2a2eaed5d41d3a39ed6fae45277aad59edfb969b1b627e8": {
+      "address": "0x9D6eeFD960F65447D24CF7139875352ffC62A49F",
+      "txHash": "0xd824dcb727d68cd36dd724724047a391891aa6d26f5b4462d0ed344014b9b1ee",
+      "layout": {
+        "solcVersion": "0.8.22",
+        "storage": [
+          {
+            "label": "agioToken",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_contract(IERC20)572",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:10"
+          },
+          {
+            "label": "cAgioToken",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_contract(IERC20)572",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:11"
+          },
+          {
+            "label": "cEthSwap",
+            "offset": 0,
+            "slot": "2",
+            "type": "t_address",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:12"
+          },
+          {
+            "label": "penaltyFee15",
+            "offset": 0,
+            "slot": "3",
+            "type": "t_uint256",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:15"
+          },
+          {
+            "label": "penaltyFee30",
+            "offset": 0,
+            "slot": "4",
+            "type": "t_uint256",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:16"
+          },
+          {
+            "label": "penaltyFee60",
+            "offset": 0,
+            "slot": "5",
+            "type": "t_uint256",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:17"
+          },
+          {
+            "label": "penaltyRecipient",
+            "offset": 0,
+            "slot": "6",
+            "type": "t_address",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:19"
+          },
+          {
+            "label": "userStakeInfo",
+            "offset": 0,
+            "slot": "7",
+            "type": "t_mapping(t_address,t_struct(StakeInfo)613_storage)",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:34"
+          },
+          {
+            "label": "totalAgioStaked",
+            "offset": 0,
+            "slot": "8",
+            "type": "t_uint256",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:35"
+          },
+          {
+            "label": "totalCAgioStaked",
+            "offset": 0,
+            "slot": "9",
+            "type": "t_uint256",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:36"
+          },
+          {
+            "label": "rewardData",
+            "offset": 0,
+            "slot": "10",
+            "type": "t_mapping(t_address,t_struct(RewardInfo)627_storage)",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:45"
+          },
+          {
+            "label": "rewardBuffer",
+            "offset": 0,
+            "slot": "11",
+            "type": "t_mapping(t_address,t_uint256)",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:47"
+          },
+          {
+            "label": "userRewardPerTokenPaid",
+            "offset": 0,
+            "slot": "12",
+            "type": "t_mapping(t_address,t_mapping(t_address,t_uint256))",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:50"
+          },
+          {
+            "label": "rewards",
+            "offset": 0,
+            "slot": "13",
+            "type": "t_mapping(t_address,t_mapping(t_address,t_uint256))",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:51"
+          },
+          {
+            "label": "rewardTokens",
+            "offset": 0,
+            "slot": "14",
+            "type": "t_array(t_address)dyn_storage",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:52"
+          },
+          {
+            "label": "liquidityProviderReleaseRatePerDay",
+            "offset": 0,
+            "slot": "15",
+            "type": "t_uint256",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:55"
+          },
+          {
+            "label": "rewardWhitelist",
+            "offset": 0,
+            "slot": "16",
+            "type": "t_mapping(t_address,t_bool)",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:58"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_struct(InitializableStorage)73_storage": {
+            "label": "struct Initializable.InitializableStorage",
+            "members": [
+              {
+                "label": "_initialized",
+                "type": "t_uint64",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "_initializing",
+                "type": "t_bool",
+                "offset": 8,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(OwnableStorage)13_storage": {
+            "label": "struct OwnableUpgradeable.OwnableStorage",
+            "members": [
+              {
+                "label": "_owner",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_uint64": {
+            "label": "uint64",
+            "numberOfBytes": "8"
+          },
+          "t_array(t_address)dyn_storage": {
+            "label": "address[]",
+            "numberOfBytes": "32"
+          },
+          "t_array(t_struct(IndividualStake)608_storage)dyn_storage": {
+            "label": "struct MultiRewardStakingUpgradeable.IndividualStake[]",
+            "numberOfBytes": "32"
+          },
+          "t_contract(IERC20)572": {
+            "label": "contract IERC20",
+            "numberOfBytes": "20"
+          },
+          "t_enum(TokenType)600": {
+            "label": "enum MultiRewardStakingUpgradeable.TokenType",
+            "members": [
+              "AGIO",
+              "CAGIO"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_mapping(t_address,t_bool)": {
+            "label": "mapping(address => bool)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_mapping(t_address,t_uint256))": {
+            "label": "mapping(address => mapping(address => uint256))",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_struct(RewardInfo)627_storage)": {
+            "label": "mapping(address => struct MultiRewardStakingUpgradeable.RewardInfo)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_struct(StakeInfo)613_storage)": {
+            "label": "mapping(address => struct MultiRewardStakingUpgradeable.StakeInfo)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_uint256)": {
+            "label": "mapping(address => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_struct(IndividualStake)608_storage": {
+            "label": "struct MultiRewardStakingUpgradeable.IndividualStake",
+            "members": [
+              {
+                "label": "amount",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "startTime",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "tokenType",
+                "type": "t_enum(TokenType)600",
+                "offset": 0,
+                "slot": "2"
+              }
+            ],
+            "numberOfBytes": "96"
+          },
+          "t_struct(RewardInfo)627_storage": {
+            "label": "struct MultiRewardStakingUpgradeable.RewardInfo",
+            "members": [
+              {
+                "label": "rewardPerTokenStored",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "lastUpdateTime",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              }
+            ],
+            "numberOfBytes": "64"
+          },
+          "t_struct(StakeInfo)613_storage": {
+            "label": "struct MultiRewardStakingUpgradeable.StakeInfo",
+            "members": [
+              {
+                "label": "individualStakes",
+                "type": "t_array(t_struct(IndividualStake)608_storage)dyn_storage",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          }
+        },
+        "namespaces": {
+          "erc7201:openzeppelin.storage.Ownable": [
+            {
+              "contract": "OwnableUpgradeable",
+              "label": "_owner",
+              "type": "t_address",
+              "src": "@openzeppelin\\contracts-upgradeable\\access\\OwnableUpgradeable.sol:24",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Initializable": [
+            {
+              "contract": "Initializable",
+              "label": "_initialized",
+              "type": "t_uint64",
+              "src": "@openzeppelin\\contracts-upgradeable\\proxy\\utils\\Initializable.sol:69",
+              "offset": 0,
+              "slot": "0"
+            },
+            {
+              "contract": "Initializable",
+              "label": "_initializing",
+              "type": "t_bool",
+              "src": "@openzeppelin\\contracts-upgradeable\\proxy\\utils\\Initializable.sol:73",
+              "offset": 8,
+              "slot": "0"
+            }
+          ]
+        }
+      }
+    },
+    "25fed8902c4f86b61856e495ca851b478b6dbc44089a2f7c38b8199385375f30": {
+      "address": "0xE5e91B63B7fB256B05979E3e2664cF075D337746",
+      "txHash": "0x689c837893015ac39682d45d3a16a271fd857c96e4ac56748e22aba969e70dc9",
+      "layout": {
+        "solcVersion": "0.8.22",
+        "storage": [
+          {
+            "label": "agioToken",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_contract(IERC20)572",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:10"
+          },
+          {
+            "label": "cAgioToken",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_contract(IERC20)572",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:11"
+          },
+          {
+            "label": "cEthSwap",
+            "offset": 0,
+            "slot": "2",
+            "type": "t_address",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:12"
+          },
+          {
+            "label": "penaltyFee15",
+            "offset": 0,
+            "slot": "3",
+            "type": "t_uint256",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:15"
+          },
+          {
+            "label": "penaltyFee30",
+            "offset": 0,
+            "slot": "4",
+            "type": "t_uint256",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:16"
+          },
+          {
+            "label": "penaltyFee60",
+            "offset": 0,
+            "slot": "5",
+            "type": "t_uint256",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:17"
+          },
+          {
+            "label": "penaltyRecipient",
+            "offset": 0,
+            "slot": "6",
+            "type": "t_address",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:19"
+          },
+          {
+            "label": "userStakeInfo",
+            "offset": 0,
+            "slot": "7",
+            "type": "t_mapping(t_address,t_struct(StakeInfo)613_storage)",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:34"
+          },
+          {
+            "label": "totalAgioStaked",
+            "offset": 0,
+            "slot": "8",
+            "type": "t_uint256",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:35"
+          },
+          {
+            "label": "totalCAgioStaked",
+            "offset": 0,
+            "slot": "9",
+            "type": "t_uint256",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:36"
+          },
+          {
+            "label": "rewardData",
+            "offset": 0,
+            "slot": "10",
+            "type": "t_mapping(t_address,t_struct(RewardInfo)627_storage)",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:45"
+          },
+          {
+            "label": "rewardBuffer",
+            "offset": 0,
+            "slot": "11",
+            "type": "t_mapping(t_address,t_uint256)",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:47"
+          },
+          {
+            "label": "userRewardPerTokenPaid",
+            "offset": 0,
+            "slot": "12",
+            "type": "t_mapping(t_address,t_mapping(t_address,t_uint256))",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:50"
+          },
+          {
+            "label": "rewards",
+            "offset": 0,
+            "slot": "13",
+            "type": "t_mapping(t_address,t_mapping(t_address,t_uint256))",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:51"
+          },
+          {
+            "label": "rewardTokens",
+            "offset": 0,
+            "slot": "14",
+            "type": "t_array(t_address)dyn_storage",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:52"
+          },
+          {
+            "label": "liquidityProviderReleaseRatePerDay",
+            "offset": 0,
+            "slot": "15",
+            "type": "t_uint256",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:55"
+          },
+          {
+            "label": "rewardWhitelist",
+            "offset": 0,
+            "slot": "16",
+            "type": "t_mapping(t_address,t_bool)",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:58"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_struct(InitializableStorage)73_storage": {
+            "label": "struct Initializable.InitializableStorage",
+            "members": [
+              {
+                "label": "_initialized",
+                "type": "t_uint64",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "_initializing",
+                "type": "t_bool",
+                "offset": 8,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(OwnableStorage)13_storage": {
+            "label": "struct OwnableUpgradeable.OwnableStorage",
+            "members": [
+              {
+                "label": "_owner",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_uint64": {
+            "label": "uint64",
+            "numberOfBytes": "8"
+          },
+          "t_array(t_address)dyn_storage": {
+            "label": "address[]",
+            "numberOfBytes": "32"
+          },
+          "t_array(t_struct(IndividualStake)608_storage)dyn_storage": {
+            "label": "struct MultiRewardStakingUpgradeable.IndividualStake[]",
+            "numberOfBytes": "32"
+          },
+          "t_contract(IERC20)572": {
+            "label": "contract IERC20",
+            "numberOfBytes": "20"
+          },
+          "t_enum(TokenType)600": {
+            "label": "enum MultiRewardStakingUpgradeable.TokenType",
+            "members": [
+              "AGIO",
+              "CAGIO"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_mapping(t_address,t_bool)": {
+            "label": "mapping(address => bool)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_mapping(t_address,t_uint256))": {
+            "label": "mapping(address => mapping(address => uint256))",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_struct(RewardInfo)627_storage)": {
+            "label": "mapping(address => struct MultiRewardStakingUpgradeable.RewardInfo)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_struct(StakeInfo)613_storage)": {
+            "label": "mapping(address => struct MultiRewardStakingUpgradeable.StakeInfo)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_uint256)": {
+            "label": "mapping(address => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_struct(IndividualStake)608_storage": {
+            "label": "struct MultiRewardStakingUpgradeable.IndividualStake",
+            "members": [
+              {
+                "label": "amount",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "startTime",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "tokenType",
+                "type": "t_enum(TokenType)600",
+                "offset": 0,
+                "slot": "2"
+              }
+            ],
+            "numberOfBytes": "96"
+          },
+          "t_struct(RewardInfo)627_storage": {
+            "label": "struct MultiRewardStakingUpgradeable.RewardInfo",
+            "members": [
+              {
+                "label": "rewardPerTokenStored",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "lastUpdateTime",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              }
+            ],
+            "numberOfBytes": "64"
+          },
+          "t_struct(StakeInfo)613_storage": {
+            "label": "struct MultiRewardStakingUpgradeable.StakeInfo",
+            "members": [
+              {
+                "label": "individualStakes",
+                "type": "t_array(t_struct(IndividualStake)608_storage)dyn_storage",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          }
+        },
+        "namespaces": {
+          "erc7201:openzeppelin.storage.Ownable": [
+            {
+              "contract": "OwnableUpgradeable",
+              "label": "_owner",
+              "type": "t_address",
+              "src": "@openzeppelin\\contracts-upgradeable\\access\\OwnableUpgradeable.sol:24",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Initializable": [
+            {
+              "contract": "Initializable",
+              "label": "_initialized",
+              "type": "t_uint64",
+              "src": "@openzeppelin\\contracts-upgradeable\\proxy\\utils\\Initializable.sol:69",
+              "offset": 0,
+              "slot": "0"
+            },
+            {
+              "contract": "Initializable",
+              "label": "_initializing",
+              "type": "t_bool",
+              "src": "@openzeppelin\\contracts-upgradeable\\proxy\\utils\\Initializable.sol:73",
+              "offset": 8,
+              "slot": "0"
+            }
+          ]
+        }
+      }
+    },
+    "5577a0ecb84dd02eb16a00cc602d414a84922e4949371c93fee457cacae638d3": {
+      "address": "0x5aCff6CD866F5D58b0C7E653443AA517DaF9182E",
+      "txHash": "0x1d13982ead11024c22f854ae7af5b5e7bf40aae601806428373b6fe4bb55b071",
+      "layout": {
+        "solcVersion": "0.8.22",
+        "storage": [
+          {
+            "label": "_initialized",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint8",
+            "contract": "Initializable",
+            "src": "@openzeppelin\\contracts-upgradeable\\proxy\\utils\\Initializable.sol:63",
+            "retypedFrom": "bool"
+          },
+          {
+            "label": "_initializing",
+            "offset": 1,
+            "slot": "0",
+            "type": "t_bool",
+            "contract": "Initializable",
+            "src": "@openzeppelin\\contracts-upgradeable\\proxy\\utils\\Initializable.sol:68"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ERC1967UpgradeUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\proxy\\ERC1967\\ERC1967UpgradeUpgradeable.sol:169"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "51",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "UUPSUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\proxy\\utils\\UUPSUpgradeable.sol:111"
+          },
+          {
+            "label": "owner",
+            "offset": 0,
+            "slot": "101",
+            "type": "t_address",
+            "contract": "FeeManager",
+            "src": "contracts\\EthFeemanager.sol:9"
+          },
+          {
+            "label": "maxAnnualFee",
+            "offset": 0,
+            "slot": "102",
+            "type": "t_uint256",
+            "contract": "FeeManager",
+            "src": "contracts\\EthFeemanager.sol:11"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_array(t_uint256)50_storage": {
+            "label": "uint256[50]",
+            "numberOfBytes": "1600"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint8": {
+            "label": "uint8",
+            "numberOfBytes": "1"
+          }
+        },
+        "namespaces": {}
+      }
+    },
+    "bd96d58bd1934f8aedd29399808289f9574817e3546b4ab43baf9c05f4ce4ebf": {
+      "address": "0x2C9899187DbaF98e4d50bfd860bF246b3fCE26bd",
+      "txHash": "0x1a6351225fe5a5ca36aff0be4f635cddde8a013a0d80bee68f21bacd7a8c5851",
+      "layout": {
+        "solcVersion": "0.8.22",
+        "storage": [
+          {
+            "label": "_initialized",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint8",
+            "contract": "Initializable",
+            "src": "@openzeppelin\\contracts-upgradeable\\proxy\\utils\\Initializable.sol:63",
+            "retypedFrom": "bool"
+          },
+          {
+            "label": "_initializing",
+            "offset": 1,
+            "slot": "0",
+            "type": "t_bool",
+            "contract": "Initializable",
+            "src": "@openzeppelin\\contracts-upgradeable\\proxy\\utils\\Initializable.sol:68"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ContextUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\utils\\ContextUpgradeable.sol:36"
+          },
+          {
+            "label": "_balances",
+            "offset": 0,
+            "slot": "51",
+            "type": "t_mapping(t_address,t_uint256)",
+            "contract": "ERC20Upgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\token\\ERC20\\ERC20Upgradeable.sol:40"
+          },
+          {
+            "label": "_allowances",
+            "offset": 0,
+            "slot": "52",
+            "type": "t_mapping(t_address,t_mapping(t_address,t_uint256))",
+            "contract": "ERC20Upgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\token\\ERC20\\ERC20Upgradeable.sol:42"
+          },
+          {
+            "label": "_totalSupply",
+            "offset": 0,
+            "slot": "53",
+            "type": "t_uint256",
+            "contract": "ERC20Upgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\token\\ERC20\\ERC20Upgradeable.sol:44"
+          },
+          {
+            "label": "_name",
+            "offset": 0,
+            "slot": "54",
+            "type": "t_string_storage",
+            "contract": "ERC20Upgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\token\\ERC20\\ERC20Upgradeable.sol:46"
+          },
+          {
+            "label": "_symbol",
+            "offset": 0,
+            "slot": "55",
+            "type": "t_string_storage",
+            "contract": "ERC20Upgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\token\\ERC20\\ERC20Upgradeable.sol:47"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "56",
+            "type": "t_array(t_uint256)45_storage",
+            "contract": "ERC20Upgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\token\\ERC20\\ERC20Upgradeable.sol:376"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "101",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ERC165Upgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\utils\\introspection\\ERC165Upgradeable.sol:41"
+          },
+          {
+            "label": "_roles",
+            "offset": 0,
+            "slot": "151",
+            "type": "t_mapping(t_bytes32,t_struct(RoleData)34_storage)",
+            "contract": "AccessControlUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\access\\AccessControlUpgradeable.sol:62"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "152",
+            "type": "t_array(t_uint256)49_storage",
+            "contract": "AccessControlUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\access\\AccessControlUpgradeable.sol:260"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "201",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "cEthToken",
+            "src": "contracts\\cETHtoken.sol:42"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_array(t_uint256)45_storage": {
+            "label": "uint256[45]",
+            "numberOfBytes": "1440"
+          },
+          "t_array(t_uint256)49_storage": {
+            "label": "uint256[49]",
+            "numberOfBytes": "1568"
+          },
+          "t_array(t_uint256)50_storage": {
+            "label": "uint256[50]",
+            "numberOfBytes": "1600"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_bytes32": {
+            "label": "bytes32",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_bool)": {
+            "label": "mapping(address => bool)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_mapping(t_address,t_uint256))": {
+            "label": "mapping(address => mapping(address => uint256))",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_uint256)": {
+            "label": "mapping(address => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_bytes32,t_struct(RoleData)34_storage)": {
+            "label": "mapping(bytes32 => struct AccessControlUpgradeable.RoleData)",
+            "numberOfBytes": "32"
+          },
+          "t_string_storage": {
+            "label": "string",
+            "numberOfBytes": "32"
+          },
+          "t_struct(RoleData)34_storage": {
+            "label": "struct AccessControlUpgradeable.RoleData",
+            "members": [
+              {
+                "label": "members",
+                "type": "t_mapping(t_address,t_bool)",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "adminRole",
+                "type": "t_bytes32",
+                "offset": 0,
+                "slot": "1"
+              }
+            ],
+            "numberOfBytes": "64"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint8": {
+            "label": "uint8",
+            "numberOfBytes": "1"
+          }
+        },
+        "namespaces": {}
+      }
+    },
+    "63270d72c9b92fd2d9a835f930455408a17a129291b6905e01e10e6673425f14": {
+      "address": "0x04bcb4501E9BEa7637335F03D005fc96151fBe95",
+      "txHash": "0x47dc5507c551805f57586e2ae8676e953af30df49fbf609e2f1b99087eaacd96",
+      "layout": {
+        "solcVersion": "0.8.22",
+        "storage": [
+          {
+            "label": "_initialized",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint8",
+            "contract": "Initializable",
+            "src": "@openzeppelin\\contracts-upgradeable\\proxy\\utils\\Initializable.sol:63",
+            "retypedFrom": "bool"
+          },
+          {
+            "label": "_initializing",
+            "offset": 1,
+            "slot": "0",
+            "type": "t_bool",
+            "contract": "Initializable",
+            "src": "@openzeppelin\\contracts-upgradeable\\proxy\\utils\\Initializable.sol:68"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ERC1967UpgradeUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\proxy\\ERC1967\\ERC1967UpgradeUpgradeable.sol:169"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "51",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "UUPSUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\proxy\\utils\\UUPSUpgradeable.sol:111"
+          },
+          {
+            "label": "ausdToken",
+            "offset": 0,
+            "slot": "101",
+            "type": "t_contract(IERC20)1180",
+            "contract": "CEthCoveragePool",
+            "src": "contracts\\CEthCoveragePool.sol:32"
+          },
+          {
+            "label": "agioToken",
+            "offset": 0,
+            "slot": "102",
+            "type": "t_contract(IERC20)1180",
+            "contract": "CEthCoveragePool",
+            "src": "contracts\\CEthCoveragePool.sol:33"
+          },
+          {
+            "label": "ethPriceOracle",
+            "offset": 0,
+            "slot": "103",
+            "type": "t_contract(IEthPriceOracle)1187",
+            "contract": "CEthCoveragePool",
+            "src": "contracts\\CEthCoveragePool.sol:34"
+          },
+          {
+            "label": "owner",
+            "offset": 0,
+            "slot": "104",
+            "type": "t_address",
+            "contract": "CEthCoveragePool",
+            "src": "contracts\\CEthCoveragePool.sol:37"
+          },
+          {
+            "label": "cEthSwapContract",
+            "offset": 0,
+            "slot": "105",
+            "type": "t_address",
+            "contract": "CEthCoveragePool",
+            "src": "contracts\\CEthCoveragePool.sol:38"
+          },
+          {
+            "label": "totalPoolTokens",
+            "offset": 0,
+            "slot": "106",
+            "type": "t_uint256",
+            "contract": "CEthCoveragePool",
+            "src": "contracts\\CEthCoveragePool.sol:41"
+          },
+          {
+            "label": "liquidityProviderPoolTokens",
+            "offset": 0,
+            "slot": "107",
+            "type": "t_mapping(t_address,t_uint256)",
+            "contract": "CEthCoveragePool",
+            "src": "contracts\\CEthCoveragePool.sol:43"
+          },
+          {
+            "label": "rewardPerTokenStored",
+            "offset": 0,
+            "slot": "108",
+            "type": "t_uint256",
+            "contract": "CEthCoveragePool",
+            "src": "contracts\\CEthCoveragePool.sol:46"
+          },
+          {
+            "label": "lastUpdateTime",
+            "offset": 0,
+            "slot": "109",
+            "type": "t_uint256",
+            "contract": "CEthCoveragePool",
+            "src": "contracts\\CEthCoveragePool.sol:47"
+          },
+          {
+            "label": "userRewardPerTokenPaid",
+            "offset": 0,
+            "slot": "110",
+            "type": "t_mapping(t_address,t_uint256)",
+            "contract": "CEthCoveragePool",
+            "src": "contracts\\CEthCoveragePool.sol:48"
+          },
+          {
+            "label": "rewards",
+            "offset": 0,
+            "slot": "111",
+            "type": "t_mapping(t_address,t_uint256)",
+            "contract": "CEthCoveragePool",
+            "src": "contracts\\CEthCoveragePool.sol:49"
+          },
+          {
+            "label": "liquidityProviderReleaseRatePerDay",
+            "offset": 0,
+            "slot": "112",
+            "type": "t_uint256",
+            "contract": "CEthCoveragePool",
+            "src": "contracts\\CEthCoveragePool.sol:52"
+          },
+          {
+            "label": "totalAccumulatedFees",
+            "offset": 0,
+            "slot": "113",
+            "type": "t_uint256",
+            "contract": "CEthCoveragePool",
+            "src": "contracts\\CEthCoveragePool.sol:53"
+          },
+          {
+            "label": "userLastUpdateTime",
+            "offset": 0,
+            "slot": "114",
+            "type": "t_mapping(t_address,t_uint256)",
+            "contract": "CEthCoveragePool",
+            "src": "contracts\\CEthCoveragePool.sol:56"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "115",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "CEthCoveragePool",
+            "src": "contracts\\CEthCoveragePool.sol:247"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_array(t_uint256)50_storage": {
+            "label": "uint256[50]",
+            "numberOfBytes": "1600"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_contract(IERC20)1180": {
+            "label": "contract IERC20",
+            "numberOfBytes": "20"
+          },
+          "t_contract(IEthPriceOracle)1187": {
+            "label": "contract IEthPriceOracle",
+            "numberOfBytes": "20"
+          },
+          "t_mapping(t_address,t_uint256)": {
+            "label": "mapping(address => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint8": {
+            "label": "uint8",
+            "numberOfBytes": "1"
+          }
+        },
+        "namespaces": {}
+      }
+    },
+    "f84780073447d6793209ab9e22530f0fde9153e0726bdcf7c6254e0a84d4a816": {
+      "address": "0x0ec7DA5e5F3bE2F309080aDF20a56f3360cF82c3",
+      "txHash": "0x12a5d02d0c1e1062f65fc8eb17ab6e0defe95460c6099e95910c9ba6fc0c4ab9",
+      "layout": {
+        "solcVersion": "0.8.22",
+        "storage": [
+          {
+            "label": "_initialized",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint8",
+            "contract": "Initializable",
+            "src": "@openzeppelin\\contracts-upgradeable\\proxy\\utils\\Initializable.sol:63",
+            "retypedFrom": "bool"
+          },
+          {
+            "label": "_initializing",
+            "offset": 1,
+            "slot": "0",
+            "type": "t_bool",
+            "contract": "Initializable",
+            "src": "@openzeppelin\\contracts-upgradeable\\proxy\\utils\\Initializable.sol:68"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ContextUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\utils\\ContextUpgradeable.sol:36"
+          },
+          {
+            "label": "_owner",
+            "offset": 0,
+            "slot": "51",
+            "type": "t_address",
+            "contract": "OwnableUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\access\\OwnableUpgradeable.sol:22"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "52",
+            "type": "t_array(t_uint256)49_storage",
+            "contract": "OwnableUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\access\\OwnableUpgradeable.sol:94"
+          },
+          {
+            "label": "agioToken",
+            "offset": 0,
+            "slot": "101",
+            "type": "t_contract(IERC20)5259",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:10"
+          },
+          {
+            "label": "cAgioToken",
+            "offset": 0,
+            "slot": "102",
+            "type": "t_contract(IERC20)5259",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:11"
+          },
+          {
+            "label": "cEthSwap",
+            "offset": 0,
+            "slot": "103",
+            "type": "t_address",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:12"
+          },
+          {
+            "label": "penaltyFee15",
+            "offset": 0,
+            "slot": "104",
+            "type": "t_uint256",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:15"
+          },
+          {
+            "label": "penaltyFee30",
+            "offset": 0,
+            "slot": "105",
+            "type": "t_uint256",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:16"
+          },
+          {
+            "label": "penaltyFee60",
+            "offset": 0,
+            "slot": "106",
+            "type": "t_uint256",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:17"
+          },
+          {
+            "label": "penaltyRecipient",
+            "offset": 0,
+            "slot": "107",
+            "type": "t_address",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:19"
+          },
+          {
+            "label": "userStakeInfo",
+            "offset": 0,
+            "slot": "108",
+            "type": "t_mapping(t_address,t_struct(StakeInfo)7368_storage)",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:34"
+          },
+          {
+            "label": "totalAgioStaked",
+            "offset": 0,
+            "slot": "109",
+            "type": "t_uint256",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:35"
+          },
+          {
+            "label": "totalCAgioStaked",
+            "offset": 0,
+            "slot": "110",
+            "type": "t_uint256",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:36"
+          },
+          {
+            "label": "rewardData",
+            "offset": 0,
+            "slot": "111",
+            "type": "t_mapping(t_address,t_struct(RewardInfo)7382_storage)",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:45"
+          },
+          {
+            "label": "rewardBuffer",
+            "offset": 0,
+            "slot": "112",
+            "type": "t_mapping(t_address,t_uint256)",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:47"
+          },
+          {
+            "label": "userRewardPerTokenPaid",
+            "offset": 0,
+            "slot": "113",
+            "type": "t_mapping(t_address,t_mapping(t_address,t_uint256))",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:50"
+          },
+          {
+            "label": "rewards",
+            "offset": 0,
+            "slot": "114",
+            "type": "t_mapping(t_address,t_mapping(t_address,t_uint256))",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:51"
+          },
+          {
+            "label": "rewardTokens",
+            "offset": 0,
+            "slot": "115",
+            "type": "t_array(t_address)dyn_storage",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:52"
+          },
+          {
+            "label": "liquidityProviderReleaseRatePerDay",
+            "offset": 0,
+            "slot": "116",
+            "type": "t_uint256",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:55"
+          },
+          {
+            "label": "rewardWhitelist",
+            "offset": 0,
+            "slot": "117",
+            "type": "t_mapping(t_address,t_bool)",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:58"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_array(t_address)dyn_storage": {
+            "label": "address[]",
+            "numberOfBytes": "32"
+          },
+          "t_array(t_struct(IndividualStake)7363_storage)dyn_storage": {
+            "label": "struct MultiRewardStakingUpgradeable.IndividualStake[]",
+            "numberOfBytes": "32"
+          },
+          "t_array(t_uint256)49_storage": {
+            "label": "uint256[49]",
+            "numberOfBytes": "1568"
+          },
+          "t_array(t_uint256)50_storage": {
+            "label": "uint256[50]",
+            "numberOfBytes": "1600"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_contract(IERC20)5259": {
+            "label": "contract IERC20",
+            "numberOfBytes": "20"
+          },
+          "t_enum(TokenType)7355": {
+            "label": "enum MultiRewardStakingUpgradeable.TokenType",
+            "members": [
+              "AGIO",
+              "CAGIO"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_mapping(t_address,t_bool)": {
+            "label": "mapping(address => bool)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_mapping(t_address,t_uint256))": {
+            "label": "mapping(address => mapping(address => uint256))",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_struct(RewardInfo)7382_storage)": {
+            "label": "mapping(address => struct MultiRewardStakingUpgradeable.RewardInfo)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_struct(StakeInfo)7368_storage)": {
+            "label": "mapping(address => struct MultiRewardStakingUpgradeable.StakeInfo)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_uint256)": {
+            "label": "mapping(address => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_struct(IndividualStake)7363_storage": {
+            "label": "struct MultiRewardStakingUpgradeable.IndividualStake",
+            "members": [
+              {
+                "label": "amount",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "startTime",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "tokenType",
+                "type": "t_enum(TokenType)7355",
+                "offset": 0,
+                "slot": "2"
+              }
+            ],
+            "numberOfBytes": "96"
+          },
+          "t_struct(RewardInfo)7382_storage": {
+            "label": "struct MultiRewardStakingUpgradeable.RewardInfo",
+            "members": [
+              {
+                "label": "rewardPerTokenStored",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "lastUpdateTime",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              }
+            ],
+            "numberOfBytes": "64"
+          },
+          "t_struct(StakeInfo)7368_storage": {
+            "label": "struct MultiRewardStakingUpgradeable.StakeInfo",
+            "members": [
+              {
+                "label": "individualStakes",
+                "type": "t_array(t_struct(IndividualStake)7363_storage)dyn_storage",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint8": {
+            "label": "uint8",
+            "numberOfBytes": "1"
+          }
+        },
+        "namespaces": {}
+      }
+    },
+    "0f0251e2dc1f4efc7047969b553a4f5dab1b9bacee829f665a2c98e77ad6af87": {
+      "address": "0xfb1aEbBE6De3D736DD629dFAC74B03F9Eb4413f9",
+      "txHash": "0xd4c2fc07f934d79db8fd77f477686fb106b75d678711919e1f73382533d7eb71",
+      "layout": {
+        "solcVersion": "0.8.22",
+        "storage": [
+          {
+            "label": "_initialized",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint8",
+            "contract": "Initializable",
+            "src": "@openzeppelin\\contracts-upgradeable\\proxy\\utils\\Initializable.sol:63",
+            "retypedFrom": "bool"
+          },
+          {
+            "label": "_initializing",
+            "offset": 1,
+            "slot": "0",
+            "type": "t_bool",
+            "contract": "Initializable",
+            "src": "@openzeppelin\\contracts-upgradeable\\proxy\\utils\\Initializable.sol:68"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ContextUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\utils\\ContextUpgradeable.sol:36"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "51",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ERC165Upgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\utils\\introspection\\ERC165Upgradeable.sol:41"
+          },
+          {
+            "label": "_name",
+            "offset": 0,
+            "slot": "101",
+            "type": "t_string_storage",
+            "contract": "ERC721Upgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\token\\ERC721\\ERC721Upgradeable.sol:25"
+          },
+          {
+            "label": "_symbol",
+            "offset": 0,
+            "slot": "102",
+            "type": "t_string_storage",
+            "contract": "ERC721Upgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\token\\ERC721\\ERC721Upgradeable.sol:28"
+          },
+          {
+            "label": "_owners",
+            "offset": 0,
+            "slot": "103",
+            "type": "t_mapping(t_uint256,t_address)",
+            "contract": "ERC721Upgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\token\\ERC721\\ERC721Upgradeable.sol:31"
+          },
+          {
+            "label": "_balances",
+            "offset": 0,
+            "slot": "104",
+            "type": "t_mapping(t_address,t_uint256)",
+            "contract": "ERC721Upgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\token\\ERC721\\ERC721Upgradeable.sol:34"
+          },
+          {
+            "label": "_tokenApprovals",
+            "offset": 0,
+            "slot": "105",
+            "type": "t_mapping(t_uint256,t_address)",
+            "contract": "ERC721Upgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\token\\ERC721\\ERC721Upgradeable.sol:37"
+          },
+          {
+            "label": "_operatorApprovals",
+            "offset": 0,
+            "slot": "106",
+            "type": "t_mapping(t_address,t_mapping(t_address,t_bool))",
+            "contract": "ERC721Upgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\token\\ERC721\\ERC721Upgradeable.sol:40"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "107",
+            "type": "t_array(t_uint256)44_storage",
+            "contract": "ERC721Upgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\token\\ERC721\\ERC721Upgradeable.sol:477"
+          },
+          {
+            "label": "_ownedTokens",
+            "offset": 0,
+            "slot": "151",
+            "type": "t_mapping(t_address,t_mapping(t_uint256,t_uint256))",
+            "contract": "ERC721EnumerableUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\token\\ERC721\\extensions\\ERC721EnumerableUpgradeable.sol:22"
+          },
+          {
+            "label": "_ownedTokensIndex",
+            "offset": 0,
+            "slot": "152",
+            "type": "t_mapping(t_uint256,t_uint256)",
+            "contract": "ERC721EnumerableUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\token\\ERC721\\extensions\\ERC721EnumerableUpgradeable.sol:25"
+          },
+          {
+            "label": "_allTokens",
+            "offset": 0,
+            "slot": "153",
+            "type": "t_array(t_uint256)dyn_storage",
+            "contract": "ERC721EnumerableUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\token\\ERC721\\extensions\\ERC721EnumerableUpgradeable.sol:28"
+          },
+          {
+            "label": "_allTokensIndex",
+            "offset": 0,
+            "slot": "154",
+            "type": "t_mapping(t_uint256,t_uint256)",
+            "contract": "ERC721EnumerableUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\token\\ERC721\\extensions\\ERC721EnumerableUpgradeable.sol:31"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "155",
+            "type": "t_array(t_uint256)46_storage",
+            "contract": "ERC721EnumerableUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\token\\ERC721\\extensions\\ERC721EnumerableUpgradeable.sol:171"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "201",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ERC1967UpgradeUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\proxy\\ERC1967\\ERC1967UpgradeUpgradeable.sol:169"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "251",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "UUPSUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\proxy\\utils\\UUPSUpgradeable.sol:111"
+          },
+          {
+            "label": "ethPriceOracle",
+            "offset": 0,
+            "slot": "301",
+            "type": "t_contract(IEthPriceOracle)4091",
+            "contract": "CEthSwap",
+            "src": "contracts\\cETHswapUpgradeable.sol:50"
+          },
+          {
+            "label": "feeManager",
+            "offset": 0,
+            "slot": "302",
+            "type": "t_contract(IFeeManager)4105",
+            "contract": "CEthSwap",
+            "src": "contracts\\cETHswapUpgradeable.sol:51"
+          },
+          {
+            "label": "cEthToken",
+            "offset": 0,
+            "slot": "303",
+            "type": "t_contract(IcEthToken)4122",
+            "contract": "CEthSwap",
+            "src": "contracts\\cETHswapUpgradeable.sol:52"
+          },
+          {
+            "label": "coveragePool",
+            "offset": 0,
+            "slot": "304",
+            "type": "t_contract(IEthCoveragePool)4143",
+            "contract": "CEthSwap",
+            "src": "contracts\\cETHswapUpgradeable.sol:53"
+          },
+          {
+            "label": "stakingContract",
+            "offset": 0,
+            "slot": "305",
+            "type": "t_contract(IAgioStaking)4129",
+            "contract": "CEthSwap",
+            "src": "contracts\\cETHswapUpgradeable.sol:54"
+          },
+          {
+            "label": "owner",
+            "offset": 0,
+            "slot": "306",
+            "type": "t_address",
+            "contract": "CEthSwap",
+            "src": "contracts\\cETHswapUpgradeable.sol:55"
+          },
+          {
+            "label": "maxTotalEthExchange",
+            "offset": 0,
+            "slot": "307",
+            "type": "t_uint256",
+            "contract": "CEthSwap",
+            "src": "contracts\\cETHswapUpgradeable.sol:57"
+          },
+          {
+            "label": "totalEthExchanged",
+            "offset": 0,
+            "slot": "308",
+            "type": "t_uint256",
+            "contract": "CEthSwap",
+            "src": "contracts\\cETHswapUpgradeable.sol:58"
+          },
+          {
+            "label": "liquidityProviderFeePercent",
+            "offset": 0,
+            "slot": "309",
+            "type": "t_uint256",
+            "contract": "CEthSwap",
+            "src": "contracts\\cETHswapUpgradeable.sol:61"
+          },
+          {
+            "label": "stakerFeePercent",
+            "offset": 0,
+            "slot": "310",
+            "type": "t_uint256",
+            "contract": "CEthSwap",
+            "src": "contracts\\cETHswapUpgradeable.sol:62"
+          },
+          {
+            "label": "maxCoverageRatio",
+            "offset": 0,
+            "slot": "311",
+            "type": "t_uint256",
+            "contract": "CEthSwap",
+            "src": "contracts\\cETHswapUpgradeable.sol:65"
+          },
+          {
+            "label": "minLockTime",
+            "offset": 0,
+            "slot": "312",
+            "type": "t_uint256",
+            "contract": "CEthSwap",
+            "src": "contracts\\cETHswapUpgradeable.sol:68"
+          },
+          {
+            "label": "minExpirationTime",
+            "offset": 0,
+            "slot": "313",
+            "type": "t_uint256",
+            "contract": "CEthSwap",
+            "src": "contracts\\cETHswapUpgradeable.sol:69"
+          },
+          {
+            "label": "coverageNFTs",
+            "offset": 0,
+            "slot": "314",
+            "type": "t_mapping(t_uint256,t_struct(CoverageNFT)4195_storage)",
+            "contract": "CEthSwap",
+            "src": "contracts\\cETHswapUpgradeable.sol:92"
+          },
+          {
+            "label": "lockInfo",
+            "offset": 0,
+            "slot": "315",
+            "type": "t_mapping(t_address,t_array(t_struct(LockInfo)4204_storage)dyn_storage)",
+            "contract": "CEthSwap",
+            "src": "contracts\\cETHswapUpgradeable.sol:93"
+          },
+          {
+            "label": "_tokenIdCounter",
+            "offset": 0,
+            "slot": "316",
+            "type": "t_struct(Counter)4009_storage",
+            "contract": "CEthSwap",
+            "src": "contracts\\cETHswapUpgradeable.sol:95"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "317",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "CEthSwap",
+            "src": "contracts\\cETHswapUpgradeable.sol:391"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_array(t_struct(LockInfo)4204_storage)dyn_storage": {
+            "label": "struct CEthSwap.LockInfo[]",
+            "numberOfBytes": "32"
+          },
+          "t_array(t_uint256)44_storage": {
+            "label": "uint256[44]",
+            "numberOfBytes": "1408"
+          },
+          "t_array(t_uint256)46_storage": {
+            "label": "uint256[46]",
+            "numberOfBytes": "1472"
+          },
+          "t_array(t_uint256)50_storage": {
+            "label": "uint256[50]",
+            "numberOfBytes": "1600"
+          },
+          "t_array(t_uint256)dyn_storage": {
+            "label": "uint256[]",
+            "numberOfBytes": "32"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_contract(IAgioStaking)4129": {
+            "label": "contract IAgioStaking",
+            "numberOfBytes": "20"
+          },
+          "t_contract(IEthCoveragePool)4143": {
+            "label": "contract IEthCoveragePool",
+            "numberOfBytes": "20"
+          },
+          "t_contract(IEthPriceOracle)4091": {
+            "label": "contract IEthPriceOracle",
+            "numberOfBytes": "20"
+          },
+          "t_contract(IFeeManager)4105": {
+            "label": "contract IFeeManager",
+            "numberOfBytes": "20"
+          },
+          "t_contract(IcEthToken)4122": {
+            "label": "contract IcEthToken",
+            "numberOfBytes": "20"
+          },
+          "t_mapping(t_address,t_array(t_struct(LockInfo)4204_storage)dyn_storage)": {
+            "label": "mapping(address => struct CEthSwap.LockInfo[])",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_bool)": {
+            "label": "mapping(address => bool)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_mapping(t_address,t_bool))": {
+            "label": "mapping(address => mapping(address => bool))",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_mapping(t_uint256,t_uint256))": {
+            "label": "mapping(address => mapping(uint256 => uint256))",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_uint256)": {
+            "label": "mapping(address => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_address)": {
+            "label": "mapping(uint256 => address)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_struct(CoverageNFT)4195_storage)": {
+            "label": "mapping(uint256 => struct CEthSwap.CoverageNFT)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_uint256)": {
+            "label": "mapping(uint256 => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_string_storage": {
+            "label": "string",
+            "numberOfBytes": "32"
+          },
+          "t_struct(Counter)4009_storage": {
+            "label": "struct Counters.Counter",
+            "members": [
+              {
+                "label": "_value",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(CoverageNFT)4195_storage": {
+            "label": "struct CEthSwap.CoverageNFT",
+            "members": [
+              {
+                "label": "cEthAmount",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "lockedPrice",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "mintTimestamp",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "expirationPeriod",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "lockPeriod",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "4"
+              }
+            ],
+            "numberOfBytes": "160"
+          },
+          "t_struct(LockInfo)4204_storage": {
+            "label": "struct CEthSwap.LockInfo",
+            "members": [
+              {
+                "label": "cEthAmount",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "lockTimestamp",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "lockDuration",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "remainingFee",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              }
+            ],
+            "numberOfBytes": "128"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint8": {
+            "label": "uint8",
+            "numberOfBytes": "1"
+          }
+        },
+        "namespaces": {}
+      }
+    },
+    "41ca86fa5642caa2e28f168ba669e80a682dd7073dc7758db629fa0c28d7c80c": {
+      "address": "0x3F4f150c156a96f87372a380905Fd91ade0FE568",
+      "txHash": "0x37ad7f146ad7ca512507bff9c81d0542aa4af307bfe97bcc754a73d6b1e6cd73",
+      "layout": {
+        "solcVersion": "0.8.22",
+        "storage": [
+          {
+            "label": "_initialized",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint8",
+            "contract": "Initializable",
+            "src": "@openzeppelin\\contracts-upgradeable\\proxy\\utils\\Initializable.sol:63",
+            "retypedFrom": "bool"
+          },
+          {
+            "label": "_initializing",
+            "offset": 1,
+            "slot": "0",
+            "type": "t_bool",
+            "contract": "Initializable",
+            "src": "@openzeppelin\\contracts-upgradeable\\proxy\\utils\\Initializable.sol:68"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ERC1967UpgradeUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\proxy\\ERC1967\\ERC1967UpgradeUpgradeable.sol:169"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "51",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "UUPSUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\proxy\\utils\\UUPSUpgradeable.sol:111"
+          },
+          {
+            "label": "ausdToken",
+            "offset": 0,
+            "slot": "101",
+            "type": "t_contract(IERC20)1180",
+            "contract": "CEthCoveragePool",
+            "src": "contracts\\CEthCoveragePool.sol:32"
+          },
+          {
+            "label": "agioToken",
+            "offset": 0,
+            "slot": "102",
+            "type": "t_contract(IERC20)1180",
+            "contract": "CEthCoveragePool",
+            "src": "contracts\\CEthCoveragePool.sol:33"
+          },
+          {
+            "label": "ethPriceOracle",
+            "offset": 0,
+            "slot": "103",
+            "type": "t_contract(IEthPriceOracle)1187",
+            "contract": "CEthCoveragePool",
+            "src": "contracts\\CEthCoveragePool.sol:34"
+          },
+          {
+            "label": "owner",
+            "offset": 0,
+            "slot": "104",
+            "type": "t_address",
+            "contract": "CEthCoveragePool",
+            "src": "contracts\\CEthCoveragePool.sol:37"
+          },
+          {
+            "label": "cEthSwapContract",
+            "offset": 0,
+            "slot": "105",
+            "type": "t_address",
+            "contract": "CEthCoveragePool",
+            "src": "contracts\\CEthCoveragePool.sol:38"
+          },
+          {
+            "label": "totalPoolTokens",
+            "offset": 0,
+            "slot": "106",
+            "type": "t_uint256",
+            "contract": "CEthCoveragePool",
+            "src": "contracts\\CEthCoveragePool.sol:41"
+          },
+          {
+            "label": "liquidityProviderPoolTokens",
+            "offset": 0,
+            "slot": "107",
+            "type": "t_mapping(t_address,t_uint256)",
+            "contract": "CEthCoveragePool",
+            "src": "contracts\\CEthCoveragePool.sol:43"
+          },
+          {
+            "label": "rewardPerTokenStored",
+            "offset": 0,
+            "slot": "108",
+            "type": "t_uint256",
+            "contract": "CEthCoveragePool",
+            "src": "contracts\\CEthCoveragePool.sol:46"
+          },
+          {
+            "label": "lastUpdateTime",
+            "offset": 0,
+            "slot": "109",
+            "type": "t_uint256",
+            "contract": "CEthCoveragePool",
+            "src": "contracts\\CEthCoveragePool.sol:47"
+          },
+          {
+            "label": "userRewardPerTokenPaid",
+            "offset": 0,
+            "slot": "110",
+            "type": "t_mapping(t_address,t_uint256)",
+            "contract": "CEthCoveragePool",
+            "src": "contracts\\CEthCoveragePool.sol:48"
+          },
+          {
+            "label": "rewards",
+            "offset": 0,
+            "slot": "111",
+            "type": "t_mapping(t_address,t_uint256)",
+            "contract": "CEthCoveragePool",
+            "src": "contracts\\CEthCoveragePool.sol:49"
+          },
+          {
+            "label": "liquidityProviderReleaseRatePerDay",
+            "offset": 0,
+            "slot": "112",
+            "type": "t_uint256",
+            "contract": "CEthCoveragePool",
+            "src": "contracts\\CEthCoveragePool.sol:52"
+          },
+          {
+            "label": "totalAccumulatedFees",
+            "offset": 0,
+            "slot": "113",
+            "type": "t_uint256",
+            "contract": "CEthCoveragePool",
+            "src": "contracts\\CEthCoveragePool.sol:53"
+          },
+          {
+            "label": "userLastUpdateTime",
+            "offset": 0,
+            "slot": "114",
+            "type": "t_mapping(t_address,t_uint256)",
+            "contract": "CEthCoveragePool",
+            "src": "contracts\\CEthCoveragePool.sol:56"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "115",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "CEthCoveragePool",
+            "src": "contracts\\CEthCoveragePool.sol:259"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_array(t_uint256)50_storage": {
+            "label": "uint256[50]",
+            "numberOfBytes": "1600"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_contract(IERC20)1180": {
+            "label": "contract IERC20",
+            "numberOfBytes": "20"
+          },
+          "t_contract(IEthPriceOracle)1187": {
+            "label": "contract IEthPriceOracle",
+            "numberOfBytes": "20"
+          },
+          "t_mapping(t_address,t_uint256)": {
+            "label": "mapping(address => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint8": {
+            "label": "uint8",
+            "numberOfBytes": "1"
+          }
+        },
+        "namespaces": {}
+      }
+    },
+    "063d64919d319a4438b9a9a475a322bca23c8031671784fd37cb08a910d5a1c0": {
+      "address": "0x18B9026e41c15DaE9BEbFA823F230e9cD1298013",
+      "txHash": "0x27586733f8b21569567ffb0a05e3c18f6bd01966d46dea689921e2134eeb6701",
+      "layout": {
+        "solcVersion": "0.8.22",
+        "storage": [
+          {
+            "label": "_initialized",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint8",
+            "contract": "Initializable",
+            "src": "@openzeppelin\\contracts-upgradeable\\proxy\\utils\\Initializable.sol:63",
+            "retypedFrom": "bool"
+          },
+          {
+            "label": "_initializing",
+            "offset": 1,
+            "slot": "0",
+            "type": "t_bool",
+            "contract": "Initializable",
+            "src": "@openzeppelin\\contracts-upgradeable\\proxy\\utils\\Initializable.sol:68"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ERC1967UpgradeUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\proxy\\ERC1967\\ERC1967UpgradeUpgradeable.sol:169"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "51",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "UUPSUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\proxy\\utils\\UUPSUpgradeable.sol:111"
+          },
+          {
+            "label": "ausdToken",
+            "offset": 0,
+            "slot": "101",
+            "type": "t_contract(IERC20)1180",
+            "contract": "CEthCoveragePool",
+            "src": "contracts\\CEthCoveragePool.sol:33"
+          },
+          {
+            "label": "agioToken",
+            "offset": 0,
+            "slot": "102",
+            "type": "t_contract(IERC20)1180",
+            "contract": "CEthCoveragePool",
+            "src": "contracts\\CEthCoveragePool.sol:34"
+          },
+          {
+            "label": "ethPriceOracle",
+            "offset": 0,
+            "slot": "103",
+            "type": "t_contract(IEthPriceOracle)1187",
+            "contract": "CEthCoveragePool",
+            "src": "contracts\\CEthCoveragePool.sol:35"
+          },
+          {
+            "label": "owner",
+            "offset": 0,
+            "slot": "104",
+            "type": "t_address",
+            "contract": "CEthCoveragePool",
+            "src": "contracts\\CEthCoveragePool.sol:38"
+          },
+          {
+            "label": "cEthSwapContract",
+            "offset": 0,
+            "slot": "105",
+            "type": "t_address",
+            "contract": "CEthCoveragePool",
+            "src": "contracts\\CEthCoveragePool.sol:39"
+          },
+          {
+            "label": "currentEpoch",
+            "offset": 0,
+            "slot": "106",
+            "type": "t_uint256",
+            "contract": "CEthCoveragePool",
+            "src": "contracts\\CEthCoveragePool.sol:51"
+          },
+          {
+            "label": "epochs",
+            "offset": 0,
+            "slot": "107",
+            "type": "t_mapping(t_uint256,t_struct(Epoch)1212_storage)",
+            "contract": "CEthCoveragePool",
+            "src": "contracts\\CEthCoveragePool.sol:53"
+          },
+          {
+            "label": "userEpochDeposits",
+            "offset": 0,
+            "slot": "108",
+            "type": "t_mapping(t_address,t_mapping(t_uint256,t_uint256))",
+            "contract": "CEthCoveragePool",
+            "src": "contracts\\CEthCoveragePool.sol:56"
+          },
+          {
+            "label": "rewardPerTokenStored",
+            "offset": 0,
+            "slot": "109",
+            "type": "t_uint256",
+            "contract": "CEthCoveragePool",
+            "src": "contracts\\CEthCoveragePool.sol:63"
+          },
+          {
+            "label": "lastUpdateTime",
+            "offset": 0,
+            "slot": "110",
+            "type": "t_uint256",
+            "contract": "CEthCoveragePool",
+            "src": "contracts\\CEthCoveragePool.sol:63"
+          },
+          {
+            "label": "userRewardPerTokenPaid",
+            "offset": 0,
+            "slot": "111",
+            "type": "t_mapping(t_address,t_uint256)",
+            "contract": "CEthCoveragePool",
+            "src": "contracts\\CEthCoveragePool.sol:64"
+          },
+          {
+            "label": "rewards",
+            "offset": 0,
+            "slot": "112",
+            "type": "t_mapping(t_address,t_uint256)",
+            "contract": "CEthCoveragePool",
+            "src": "contracts\\CEthCoveragePool.sol:66"
+          },
+          {
+            "label": "liquidityProviderReleaseRatePerDay",
+            "offset": 0,
+            "slot": "113",
+            "type": "t_uint256",
+            "contract": "CEthCoveragePool",
+            "src": "contracts\\CEthCoveragePool.sol:66"
+          },
+          {
+            "label": "totalAccumulatedFees",
+            "offset": 0,
+            "slot": "114",
+            "type": "t_uint256",
+            "contract": "CEthCoveragePool",
+            "src": "contracts\\CEthCoveragePool.sol:70"
+          },
+          {
+            "label": "userLastUpdateTime",
+            "offset": 0,
+            "slot": "115",
+            "type": "t_mapping(t_address,t_uint256)",
+            "contract": "CEthCoveragePool",
+            "src": "contracts\\CEthCoveragePool.sol:72"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "116",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "CEthCoveragePool",
+            "src": "contracts\\CEthCoveragePool.sol:331"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_array(t_uint256)50_storage": {
+            "label": "uint256[50]",
+            "numberOfBytes": "1600"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_contract(IERC20)1180": {
+            "label": "contract IERC20",
+            "numberOfBytes": "20"
+          },
+          "t_contract(IEthPriceOracle)1187": {
+            "label": "contract IEthPriceOracle",
+            "numberOfBytes": "20"
+          },
+          "t_mapping(t_address,t_mapping(t_uint256,t_uint256))": {
+            "label": "mapping(address => mapping(uint256 => uint256))",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_uint256)": {
+            "label": "mapping(address => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_struct(Epoch)1212_storage)": {
+            "label": "mapping(uint256 => struct CEthCoveragePool.Epoch)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_uint256)": {
+            "label": "mapping(uint256 => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_struct(Epoch)1212_storage": {
+            "label": "struct CEthCoveragePool.Epoch",
+            "members": [
+              {
+                "label": "totalDeposits",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "freeLiquidity",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "closed",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "2"
+              }
+            ],
+            "numberOfBytes": "96"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint8": {
+            "label": "uint8",
+            "numberOfBytes": "1"
+          }
+        },
+        "namespaces": {}
+      }
+    },
+    "fab768204388870b8567ac9650c52dc980884e888a71860fd7819c91165def01": {
+      "address": "0x6F8C4B92e558401a0ebB60f5DbB480Ba0B2D31E1",
+      "txHash": "0xf190119a0d7e36b417f53cfa85524b78ba349837913fda2bc4a1f36d77b82236",
+      "layout": {
+        "solcVersion": "0.8.22",
+        "storage": [
+          {
+            "label": "_initialized",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint8",
+            "contract": "Initializable",
+            "src": "@openzeppelin\\contracts-upgradeable\\proxy\\utils\\Initializable.sol:62",
+            "retypedFrom": "bool"
+          },
+          {
+            "label": "_initializing",
+            "offset": 1,
+            "slot": "0",
+            "type": "t_bool",
+            "contract": "Initializable",
+            "src": "@openzeppelin\\contracts-upgradeable\\proxy\\utils\\Initializable.sol:67"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ContextUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\utils\\ContextUpgradeable.sol:36"
+          },
+          {
+            "label": "_owner",
+            "offset": 0,
+            "slot": "51",
+            "type": "t_address",
+            "contract": "OwnableUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\access\\OwnableUpgradeable.sol:22"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "52",
+            "type": "t_array(t_uint256)49_storage",
+            "contract": "OwnableUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\access\\OwnableUpgradeable.sol:94"
+          },
+          {
+            "label": "agioToken",
+            "offset": 0,
+            "slot": "101",
+            "type": "t_contract(IERC20)4081",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:10"
+          },
+          {
+            "label": "cAgioToken",
+            "offset": 0,
+            "slot": "102",
+            "type": "t_contract(IERC20)4081",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:11"
+          },
+          {
+            "label": "cEthSwap",
+            "offset": 0,
+            "slot": "103",
+            "type": "t_address",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:15"
+          },
+          {
+            "label": "authorizedSwaps",
+            "offset": 0,
+            "slot": "104",
+            "type": "t_mapping(t_address,t_bool)",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:18"
+          },
+          {
+            "label": "penaltyFee15",
+            "offset": 0,
+            "slot": "105",
+            "type": "t_uint256",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:21"
+          },
+          {
+            "label": "penaltyFee30",
+            "offset": 0,
+            "slot": "106",
+            "type": "t_uint256",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:22"
+          },
+          {
+            "label": "penaltyFee60",
+            "offset": 0,
+            "slot": "107",
+            "type": "t_uint256",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:23"
+          },
+          {
+            "label": "penaltyRecipient",
+            "offset": 0,
+            "slot": "108",
+            "type": "t_address",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:25"
+          },
+          {
+            "label": "userStakeInfo",
+            "offset": 0,
+            "slot": "109",
+            "type": "t_mapping(t_address,t_struct(StakeInfo)6506_storage)",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:40"
+          },
+          {
+            "label": "totalAgioStaked",
+            "offset": 0,
+            "slot": "110",
+            "type": "t_uint256",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:41"
+          },
+          {
+            "label": "totalCAgioStaked",
+            "offset": 0,
+            "slot": "111",
+            "type": "t_uint256",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:42"
+          },
+          {
+            "label": "rewardData",
+            "offset": 0,
+            "slot": "112",
+            "type": "t_mapping(t_address,t_struct(RewardInfo)6520_storage)",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:51"
+          },
+          {
+            "label": "rewardBuffer",
+            "offset": 0,
+            "slot": "113",
+            "type": "t_mapping(t_address,t_uint256)",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:53"
+          },
+          {
+            "label": "userRewardPerTokenPaid",
+            "offset": 0,
+            "slot": "114",
+            "type": "t_mapping(t_address,t_mapping(t_address,t_uint256))",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:56"
+          },
+          {
+            "label": "rewards",
+            "offset": 0,
+            "slot": "115",
+            "type": "t_mapping(t_address,t_mapping(t_address,t_uint256))",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:57"
+          },
+          {
+            "label": "rewardTokens",
+            "offset": 0,
+            "slot": "116",
+            "type": "t_array(t_address)dyn_storage",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:58"
+          },
+          {
+            "label": "liquidityProviderReleaseRatePerDay",
+            "offset": 0,
+            "slot": "117",
+            "type": "t_uint256",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:61"
+          },
+          {
+            "label": "rewardWhitelist",
+            "offset": 0,
+            "slot": "118",
+            "type": "t_mapping(t_address,t_bool)",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:64"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "119",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "MultiRewardStakingUpgradeable",
+            "src": "contracts\\MultiRewardStakingUpgradeable.sol:331"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_array(t_address)dyn_storage": {
+            "label": "address[]",
+            "numberOfBytes": "32"
+          },
+          "t_array(t_struct(IndividualStake)6501_storage)dyn_storage": {
+            "label": "struct MultiRewardStakingUpgradeable.IndividualStake[]",
+            "numberOfBytes": "32"
+          },
+          "t_array(t_uint256)49_storage": {
+            "label": "uint256[49]",
+            "numberOfBytes": "1568"
+          },
+          "t_array(t_uint256)50_storage": {
+            "label": "uint256[50]",
+            "numberOfBytes": "1600"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_contract(IERC20)4081": {
+            "label": "contract IERC20",
+            "numberOfBytes": "20"
+          },
+          "t_enum(TokenType)6493": {
+            "label": "enum MultiRewardStakingUpgradeable.TokenType",
+            "members": [
+              "AGIO",
+              "CAGIO"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_mapping(t_address,t_bool)": {
+            "label": "mapping(address => bool)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_mapping(t_address,t_uint256))": {
+            "label": "mapping(address => mapping(address => uint256))",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_struct(RewardInfo)6520_storage)": {
+            "label": "mapping(address => struct MultiRewardStakingUpgradeable.RewardInfo)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_struct(StakeInfo)6506_storage)": {
+            "label": "mapping(address => struct MultiRewardStakingUpgradeable.StakeInfo)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_uint256)": {
+            "label": "mapping(address => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_struct(IndividualStake)6501_storage": {
+            "label": "struct MultiRewardStakingUpgradeable.IndividualStake",
+            "members": [
+              {
+                "label": "amount",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "startTime",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "tokenType",
+                "type": "t_enum(TokenType)6493",
+                "offset": 0,
+                "slot": "2"
+              }
+            ],
+            "numberOfBytes": "96"
+          },
+          "t_struct(RewardInfo)6520_storage": {
+            "label": "struct MultiRewardStakingUpgradeable.RewardInfo",
+            "members": [
+              {
+                "label": "rewardPerTokenStored",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "lastUpdateTime",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              }
+            ],
+            "numberOfBytes": "64"
+          },
+          "t_struct(StakeInfo)6506_storage": {
+            "label": "struct MultiRewardStakingUpgradeable.StakeInfo",
+            "members": [
+              {
+                "label": "individualStakes",
+                "type": "t_array(t_struct(IndividualStake)6501_storage)dyn_storage",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint8": {
+            "label": "uint8",
+            "numberOfBytes": "1"
+          }
+        },
+        "namespaces": {}
+      }
+    },
+    "398adb4619d645b5c5458b2617ad3befc7eeb747ce2d19330e517c29931b7dfb": {
+      "address": "0xDaEeeAf65ADf1B918932c83970C46EB65826a774",
+      "txHash": "0xc732ef9fc32648806ba568950a89b26dca0f5aed63f540c7deeeaa41473eb286",
+      "layout": {
+        "solcVersion": "0.8.22",
+        "storage": [
+          {
+            "label": "_initialized",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint8",
+            "contract": "Initializable",
+            "src": "@openzeppelin\\contracts-upgradeable\\proxy\\utils\\Initializable.sol:62",
+            "retypedFrom": "bool"
+          },
+          {
+            "label": "_initializing",
+            "offset": 1,
+            "slot": "0",
+            "type": "t_bool",
+            "contract": "Initializable",
+            "src": "@openzeppelin\\contracts-upgradeable\\proxy\\utils\\Initializable.sol:67"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ContextUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\utils\\ContextUpgradeable.sol:36"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "51",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ERC165Upgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\utils\\introspection\\ERC165Upgradeable.sol:41"
+          },
+          {
+            "label": "_name",
+            "offset": 0,
+            "slot": "101",
+            "type": "t_string_storage",
+            "contract": "ERC721Upgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\token\\ERC721\\ERC721Upgradeable.sol:25"
+          },
+          {
+            "label": "_symbol",
+            "offset": 0,
+            "slot": "102",
+            "type": "t_string_storage",
+            "contract": "ERC721Upgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\token\\ERC721\\ERC721Upgradeable.sol:28"
+          },
+          {
+            "label": "_owners",
+            "offset": 0,
+            "slot": "103",
+            "type": "t_mapping(t_uint256,t_address)",
+            "contract": "ERC721Upgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\token\\ERC721\\ERC721Upgradeable.sol:31"
+          },
+          {
+            "label": "_balances",
+            "offset": 0,
+            "slot": "104",
+            "type": "t_mapping(t_address,t_uint256)",
+            "contract": "ERC721Upgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\token\\ERC721\\ERC721Upgradeable.sol:34"
+          },
+          {
+            "label": "_tokenApprovals",
+            "offset": 0,
+            "slot": "105",
+            "type": "t_mapping(t_uint256,t_address)",
+            "contract": "ERC721Upgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\token\\ERC721\\ERC721Upgradeable.sol:37"
+          },
+          {
+            "label": "_operatorApprovals",
+            "offset": 0,
+            "slot": "106",
+            "type": "t_mapping(t_address,t_mapping(t_address,t_bool))",
+            "contract": "ERC721Upgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\token\\ERC721\\ERC721Upgradeable.sol:40"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "107",
+            "type": "t_array(t_uint256)44_storage",
+            "contract": "ERC721Upgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\token\\ERC721\\ERC721Upgradeable.sol:465"
+          },
+          {
+            "label": "_ownedTokens",
+            "offset": 0,
+            "slot": "151",
+            "type": "t_mapping(t_address,t_mapping(t_uint256,t_uint256))",
+            "contract": "ERC721EnumerableUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\token\\ERC721\\extensions\\ERC721EnumerableUpgradeable.sol:22"
+          },
+          {
+            "label": "_ownedTokensIndex",
+            "offset": 0,
+            "slot": "152",
+            "type": "t_mapping(t_uint256,t_uint256)",
+            "contract": "ERC721EnumerableUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\token\\ERC721\\extensions\\ERC721EnumerableUpgradeable.sol:25"
+          },
+          {
+            "label": "_allTokens",
+            "offset": 0,
+            "slot": "153",
+            "type": "t_array(t_uint256)dyn_storage",
+            "contract": "ERC721EnumerableUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\token\\ERC721\\extensions\\ERC721EnumerableUpgradeable.sol:28"
+          },
+          {
+            "label": "_allTokensIndex",
+            "offset": 0,
+            "slot": "154",
+            "type": "t_mapping(t_uint256,t_uint256)",
+            "contract": "ERC721EnumerableUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\token\\ERC721\\extensions\\ERC721EnumerableUpgradeable.sol:31"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "155",
+            "type": "t_array(t_uint256)46_storage",
+            "contract": "ERC721EnumerableUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\token\\ERC721\\extensions\\ERC721EnumerableUpgradeable.sol:175"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "201",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ERC1967UpgradeUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\proxy\\ERC1967\\ERC1967UpgradeUpgradeable.sol:211"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "251",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "UUPSUpgradeable",
+            "src": "@openzeppelin\\contracts-upgradeable\\proxy\\utils\\UUPSUpgradeable.sol:107"
+          },
+          {
+            "label": "ethPriceOracle",
+            "offset": 0,
+            "slot": "301",
+            "type": "t_contract(IEthPriceOracle)2910",
+            "contract": "CEthSwap",
+            "src": "contracts\\cETHswapUpgradeable.sol:50"
+          },
+          {
+            "label": "feeManager",
+            "offset": 0,
+            "slot": "302",
+            "type": "t_contract(IFeeManager)2924",
+            "contract": "CEthSwap",
+            "src": "contracts\\cETHswapUpgradeable.sol:51"
+          },
+          {
+            "label": "cEthToken",
+            "offset": 0,
+            "slot": "303",
+            "type": "t_contract(IcEthToken)2941",
+            "contract": "CEthSwap",
+            "src": "contracts\\cETHswapUpgradeable.sol:52"
+          },
+          {
+            "label": "coveragePool",
+            "offset": 0,
+            "slot": "304",
+            "type": "t_contract(IEthCoveragePool)2962",
+            "contract": "CEthSwap",
+            "src": "contracts\\cETHswapUpgradeable.sol:53"
+          },
+          {
+            "label": "stakingContract",
+            "offset": 0,
+            "slot": "305",
+            "type": "t_contract(IAgioStaking)2948",
+            "contract": "CEthSwap",
+            "src": "contracts\\cETHswapUpgradeable.sol:54"
+          },
+          {
+            "label": "owner",
+            "offset": 0,
+            "slot": "306",
+            "type": "t_address",
+            "contract": "CEthSwap",
+            "src": "contracts\\cETHswapUpgradeable.sol:55"
+          },
+          {
+            "label": "maxTotalEthExchange",
+            "offset": 0,
+            "slot": "307",
+            "type": "t_uint256",
+            "contract": "CEthSwap",
+            "src": "contracts\\cETHswapUpgradeable.sol:57"
+          },
+          {
+            "label": "totalEthExchanged",
+            "offset": 0,
+            "slot": "308",
+            "type": "t_uint256",
+            "contract": "CEthSwap",
+            "src": "contracts\\cETHswapUpgradeable.sol:58"
+          },
+          {
+            "label": "liquidityProviderFeePercent",
+            "offset": 0,
+            "slot": "309",
+            "type": "t_uint256",
+            "contract": "CEthSwap",
+            "src": "contracts\\cETHswapUpgradeable.sol:61"
+          },
+          {
+            "label": "stakerFeePercent",
+            "offset": 0,
+            "slot": "310",
+            "type": "t_uint256",
+            "contract": "CEthSwap",
+            "src": "contracts\\cETHswapUpgradeable.sol:62"
+          },
+          {
+            "label": "maxCoverageRatio",
+            "offset": 0,
+            "slot": "311",
+            "type": "t_uint256",
+            "contract": "CEthSwap",
+            "src": "contracts\\cETHswapUpgradeable.sol:65"
+          },
+          {
+            "label": "minLockTime",
+            "offset": 0,
+            "slot": "312",
+            "type": "t_uint256",
+            "contract": "CEthSwap",
+            "src": "contracts\\cETHswapUpgradeable.sol:68"
+          },
+          {
+            "label": "minExpirationTime",
+            "offset": 0,
+            "slot": "313",
+            "type": "t_uint256",
+            "contract": "CEthSwap",
+            "src": "contracts\\cETHswapUpgradeable.sol:69"
+          },
+          {
+            "label": "coverageNFTs",
+            "offset": 0,
+            "slot": "314",
+            "type": "t_mapping(t_uint256,t_struct(CoverageNFT)3014_storage)",
+            "contract": "CEthSwap",
+            "src": "contracts\\cETHswapUpgradeable.sol:92"
+          },
+          {
+            "label": "lockInfo",
+            "offset": 0,
+            "slot": "315",
+            "type": "t_mapping(t_address,t_array(t_struct(LockInfo)3023_storage)dyn_storage)",
+            "contract": "CEthSwap",
+            "src": "contracts\\cETHswapUpgradeable.sol:93"
+          },
+          {
+            "label": "_tokenIdCounter",
+            "offset": 0,
+            "slot": "316",
+            "type": "t_struct(Counter)2828_storage",
+            "contract": "CEthSwap",
+            "src": "contracts\\cETHswapUpgradeable.sol:95"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "317",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "CEthSwap",
+            "src": "contracts\\cETHswapUpgradeable.sol:403"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_array(t_struct(LockInfo)3023_storage)dyn_storage": {
+            "label": "struct CEthSwap.LockInfo[]",
+            "numberOfBytes": "32"
+          },
+          "t_array(t_uint256)44_storage": {
+            "label": "uint256[44]",
+            "numberOfBytes": "1408"
+          },
+          "t_array(t_uint256)46_storage": {
+            "label": "uint256[46]",
+            "numberOfBytes": "1472"
+          },
+          "t_array(t_uint256)50_storage": {
+            "label": "uint256[50]",
+            "numberOfBytes": "1600"
+          },
+          "t_array(t_uint256)dyn_storage": {
+            "label": "uint256[]",
+            "numberOfBytes": "32"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_contract(IAgioStaking)2948": {
+            "label": "contract IAgioStaking",
+            "numberOfBytes": "20"
+          },
+          "t_contract(IEthCoveragePool)2962": {
+            "label": "contract IEthCoveragePool",
+            "numberOfBytes": "20"
+          },
+          "t_contract(IEthPriceOracle)2910": {
+            "label": "contract IEthPriceOracle",
+            "numberOfBytes": "20"
+          },
+          "t_contract(IFeeManager)2924": {
+            "label": "contract IFeeManager",
+            "numberOfBytes": "20"
+          },
+          "t_contract(IcEthToken)2941": {
+            "label": "contract IcEthToken",
+            "numberOfBytes": "20"
+          },
+          "t_mapping(t_address,t_array(t_struct(LockInfo)3023_storage)dyn_storage)": {
+            "label": "mapping(address => struct CEthSwap.LockInfo[])",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_bool)": {
+            "label": "mapping(address => bool)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_mapping(t_address,t_bool))": {
+            "label": "mapping(address => mapping(address => bool))",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_mapping(t_uint256,t_uint256))": {
+            "label": "mapping(address => mapping(uint256 => uint256))",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_uint256)": {
+            "label": "mapping(address => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_address)": {
+            "label": "mapping(uint256 => address)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_struct(CoverageNFT)3014_storage)": {
+            "label": "mapping(uint256 => struct CEthSwap.CoverageNFT)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_uint256)": {
+            "label": "mapping(uint256 => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_string_storage": {
+            "label": "string",
+            "numberOfBytes": "32"
+          },
+          "t_struct(Counter)2828_storage": {
+            "label": "struct Counters.Counter",
+            "members": [
+              {
+                "label": "_value",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(CoverageNFT)3014_storage": {
+            "label": "struct CEthSwap.CoverageNFT",
+            "members": [
+              {
+                "label": "cEthAmount",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "lockedPrice",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "mintTimestamp",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "expirationPeriod",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "lockPeriod",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "4"
+              }
+            ],
+            "numberOfBytes": "160"
+          },
+          "t_struct(LockInfo)3023_storage": {
+            "label": "struct CEthSwap.LockInfo",
+            "members": [
+              {
+                "label": "cEthAmount",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "lockTimestamp",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "lockDuration",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "remainingFee",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              }
+            ],
+            "numberOfBytes": "128"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint8": {
+            "label": "uint8",
+            "numberOfBytes": "1"
+          }
+        },
+        "namespaces": {}
+      }
+    }
+  }
+}
